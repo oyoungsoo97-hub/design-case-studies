@@ -24,8 +24,8 @@ Technical verification is not a substitute for user research. No adoption, conve
 
 ## Related portfolio work
 
-- [Office Tool — software workflows](https://brilliant-puffpuff-c0d032.netlify.app/#office)
-- [ELNA Products — product discovery](https://brilliant-puffpuff-c0d032.netlify.app/#elna)
-- [AnyDesk Racing — product storytelling](https://brilliant-puffpuff-c0d032.netlify.app/#racing)
+- [Office Tool — software workflows](https://brilliant-puffpuff-c0d032.netlify.app/#office-tool.html)
+- [ELNA Products — product discovery](https://brilliant-puffpuff-c0d032.netlify.app/#elna-products.html)
+- [AnyDesk Racing — product storytelling](https://brilliant-puffpuff-c0d032.netlify.app/#anydesk-racing.html)
 
 [How to suggest a correction](CONTRIBUTING.md) · [Content and asset scope](CONTENT_NOTES.md)

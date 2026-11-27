@@ -24,8 +24,8 @@ Technische Prüfungen ersetzen keine Nutzungsforschung. Verbesserungen bei Nutzu
 
 ## Weitere Portfolioarbeiten
 
-- [Office Tool — software workflows](https://brilliant-puffpuff-c0d032.netlify.app/#office)
-- [ELNA Products — product discovery](https://brilliant-puffpuff-c0d032.netlify.app/#elna)
-- [AnyDesk Racing — product storytelling](https://brilliant-puffpuff-c0d032.netlify.app/#racing)
+- [Office Tool — Arbeitsabläufe in der Software](https://brilliant-puffpuff-c0d032.netlify.app/#office-tool.html)
+- [ELNA Products — Produkte im Katalog entdecken](https://brilliant-puffpuff-c0d032.netlify.app/#elna-products.html)
+- [AnyDesk Racing — Eine Kampagne erklärt das Produkt](https://brilliant-puffpuff-c0d032.netlify.app/#anydesk-racing.html)
 
 [How to suggest a correction](CONTRIBUTING.md) · [Content and asset scope](CONTENT_NOTES.md)

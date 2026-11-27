@@ -24,8 +24,8 @@
 
 ## 기존 포트폴리오 작업
 
-- [Office Tool — software workflows](https://brilliant-puffpuff-c0d032.netlify.app/#office)
-- [ELNA Products — product discovery](https://brilliant-puffpuff-c0d032.netlify.app/#elna)
-- [AnyDesk Racing — product storytelling](https://brilliant-puffpuff-c0d032.netlify.app/#racing)
+- [Office Tool — 소프트웨어 작업 흐름](https://brilliant-puffpuff-c0d032.netlify.app/#office-tool.html)
+- [ELNA Products — 제품 탐색](https://brilliant-puffpuff-c0d032.netlify.app/#elna-products.html)
+- [AnyDesk Racing — 제품을 소개하는 캠페인 페이지](https://brilliant-puffpuff-c0d032.netlify.app/#anydesk-racing.html)
 
 [How to suggest a correction](CONTRIBUTING.md) · [Content and asset scope](CONTENT_NOTES.md)
